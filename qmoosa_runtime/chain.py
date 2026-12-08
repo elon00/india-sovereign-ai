@@ -7,7 +7,8 @@ import json
 import re
 from urllib.parse import urlparse
 from urllib.request import Request, build_opener
-from .ai import NoRedirect, IntegrationError
+
+from .ai import IntegrationError, NoRedirect
 
 
 def quantity(value):

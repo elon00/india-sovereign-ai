@@ -4,10 +4,10 @@ Prototype memory-only keys. This is not a FIPS-validated module, a secure key
 vault, authenticated peer identity, blockchain signing or on-chain PQC.
 """
 import json
-from pathlib import Path
 import re
 import shutil
 import subprocess
+from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 

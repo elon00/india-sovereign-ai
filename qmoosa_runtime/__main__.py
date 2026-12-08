@@ -3,10 +3,12 @@ import argparse
 import json
 import os
 from pathlib import Path
+
 from .ai import GeminiPlanner
 from .chain import EvmReader
-from .quantum import solve_qubo
 from .deployment import prepare_sepolia_creation
+from .quantum import solve_qubo
+
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)

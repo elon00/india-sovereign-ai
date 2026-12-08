@@ -1,7 +1,7 @@
 """Opt-in Gemini text planning. Model output never executes tools or transactions."""
 import json
 import re
-from urllib.request import Request, build_opener, HTTPRedirectHandler
+from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 
 class IntegrationError(RuntimeError):

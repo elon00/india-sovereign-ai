@@ -3,9 +3,10 @@ import hmac
 import subprocess
 import unittest
 from unittest.mock import patch
-from src.sovereign_core import SovereignNode
-from src.pqc_layer import SovereignPqcEngine
+
 from src.conway_consensus import ConwayConsensusGrid
+from src.pqc_layer import SovereignPqcEngine
+from src.sovereign_core import SovereignNode
 from src.x402_telemetry import X402SovereignGateway
 
 

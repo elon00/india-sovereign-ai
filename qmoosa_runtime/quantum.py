@@ -2,6 +2,7 @@
 import itertools
 import math
 
+
 def solve_qubo(matrix):
     if not isinstance(matrix, list) or not 1 <= len(matrix) <= 12:
         raise ValueError("Use 1 to 12 binary variables")

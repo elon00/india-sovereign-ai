@@ -1,5 +1,8 @@
 import unittest
+
 from qmoosa_runtime.deployment import prepare_sepolia_creation
+
+
 class DeploymentTests(unittest.TestCase):
     def test_only_unsigned_zero_value_sepolia_plan_is_produced(self):
         item=prepare_sepolia_creation(sender="0x"+"11"*20,init_bytecode="0x6000",source_sha256="a"*64,gas_limit=100000)

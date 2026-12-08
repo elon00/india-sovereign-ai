@@ -2,6 +2,7 @@ import io
 import json
 import unittest
 from unittest.mock import patch
+
 from qmoosa_runtime.ai import GeminiPlanner, IntegrationError
 from qmoosa_runtime.chain import EvmReader, quantity
 from qmoosa_runtime.quantum import solve_qubo
